@@ -19,10 +19,10 @@ juce_add_plugin(LowballerFromUlaniv
     COPY_PLUGIN_AFTER_BUILD FALSE
     VST3_CATEGORIES Fx)
 
-juce_add_binary_data(LowballerAssets SOURCES Assets/logo.png Assets/star.png)
+juce_add_binary_data(LowballerAssets SOURCES logo.png star.png)
 
 target_sources(LowballerFromUlaniv PRIVATE
-    Source/PluginProcessor.cpp Source/PluginEditor.cpp)
+    PluginProcessor.cpp PluginEditor.cpp)
 
 target_compile_definitions(LowballerFromUlaniv PUBLIC
     JUCE_WEB_BROWSER=0 JUCE_USE_CURL=0 JUCE_VST3_CAN_REPLACE_VST2=0)
